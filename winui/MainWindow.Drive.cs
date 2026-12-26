@@ -121,7 +121,7 @@ public sealed partial class MainWindow
 
         // "Aggiungi account" just above the space left.
         var bottom = new StackPanel { Spacing = 8, Padding = new Thickness(12, 12, 12, 4) };
-        var add = new Button { HorizontalAlignment = HorizontalAlignment.Stretch, HorizontalContentAlignment = HorizontalAlignment.Left, Background = new SolidColorBrush(Microsoft.UI.Colors.Transparent), BorderThickness = new Thickness(0), Padding = new Thickness(0, 6, 0, 6) };
+        var add = new Button { HorizontalAlignment = HorizontalAlignment.Stretch, HorizontalContentAlignment = HorizontalAlignment.Left, Background = new SolidColorBrush(Microsoft.UI.Colors.Transparent), BorderThickness = new Thickness(0), Padding = new Thickness(12, 6, 12, 6) };
         var addFace = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 12 };
         addFace.Children.Add(new FontIcon { Glyph = "\uE710", FontSize = 16 });
         addFace.Children.Add(new TextBlock { Text = "Aggiungi account", VerticalAlignment = VerticalAlignment.Center });
