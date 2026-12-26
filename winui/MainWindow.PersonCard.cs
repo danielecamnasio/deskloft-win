@@ -117,7 +117,6 @@ public sealed partial class MainWindow
         }
         Row("\uE821", "Azienda", p["org"]?.GetValue<string>() ?? "", false);
         Row("\uE77B", "Ruolo", p["title"]?.GetValue<string>() ?? "", false);
-        Row("\uE779", "Rubrica", book, false);
 
         var recent = PersonCardFrame("Attività recente");
         recent.Children.Add(new ProgressRing { IsActive = true, Width = 20, Height = 20, HorizontalAlignment = HorizontalAlignment.Left, Margin = new Thickness(0, 8, 0, 8) });
